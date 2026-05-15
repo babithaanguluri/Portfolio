@@ -1,4 +1,4 @@
-# Babitha Esther Rani - Professional Portfolio
+# Babitha Esther Rani - Portfolio
 
 Welcome to my modern, high-performance personal portfolio website built with **React**, **Vite**, **Tailwind CSS**, and **Framer Motion**. This project serves as a digital resume and showcases my journey as a Computer Science Engineering student and Software Developer, with a strong focus on backend architectures and scalable systems.
 
