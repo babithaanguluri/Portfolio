@@ -2,12 +2,12 @@
 
 Welcome to my modern, high-performance personal portfolio website built with **React**, **Vite**, **Tailwind CSS**, and **Framer Motion**. This project serves as a digital resume and showcases my journey as a Computer Science Engineering student and Software Developer, with a strong focus on backend architectures and scalable systems.
 
-## 🚀 Live Demo & Local Preview
+## Live Demo & Local Preview
 
-- **Live Site**: [babithaanguluri.github.io](https://babithaanguluri.github.io/)
+- **Live Site**: (https://babitha-anguluri.vercel.app/)
 - **Local Dev Server**: [http://localhost:5173](http://localhost:5173) *(Requires running `npm run dev` first)*
 
-## ✨ Key Features
+## Key Features
 
 - **Premium Dark Aesthetic**: A sleek, modern design utilizing glassmorphism, smooth gradients, and curated dark color palettes.
 - **Dynamic Animations**: Fluid scroll-triggered micro-animations and hover effects powered by Framer Motion.
@@ -21,14 +21,14 @@ Welcome to my modern, high-performance personal portfolio website built with **R
 - **Responsive Layout**: Seamlessly adapts to mobile, tablet, and desktop viewports.
 - **Performance Optimized**: High Google Lighthouse scores for Performance, Accessibility, Best Practices, and SEO.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Frontend Framework**: React 19, Vite
 - **Styling**: Tailwind CSS (with a custom index.css for global utilities and design tokens)
 - **Animations**: Framer Motion
 - **Icons**: Lucide React
 
-## 📦 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Node.js (v18 or higher)
@@ -56,7 +56,7 @@ Welcome to my modern, high-performance personal portfolio website built with **R
    npm run build
    ```
 
-## 👤 Author
+## Author
 **Babitha Esther Rani Anguluri**
 - [GitHub](https://github.com/babithaanguluri)
 - [LinkedIn](https://www.linkedin.com/in/babitha-esther-rani-anguluri-882042292/)
